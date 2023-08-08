@@ -36,8 +36,8 @@ I can log out of my account and be redirected to a page displaying recent FauxTw
 So that I can easily log out to keep my information secure.
 
 
-Cart Feature
 
+Cart Feature
 
 -View what is in the Cart
 I can be able to see all the products in my cart and the quantity
