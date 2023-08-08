@@ -23,5 +23,9 @@ View the Products
 View the Reviews for each product
 <img width="1207" alt="Screenshot 2023-08-07 at 8 04 31 PM" src="https://github.com/mmike1717/Apple-Website-Clone/assets/125857252/77320ac0-3fa9-4150-8076-84ff05865b21">
 
+Submit Review Form, is an example will make better
+<img width="514" alt="Screenshot 2023-08-08 at 1 37 26 PM" src="https://github.com/mmike1717/Apple-Website-Clone/assets/125857252/6deb625b-6964-44ff-85af-d86fa5b43e39">
+
+
 The products in their carts
 <img width="1037" alt="Screenshot 2023-08-07 at 7 45 55 PM" src="https://github.com/mmike1717/Apple-Website-Clone/assets/125857252/5c651cf1-4f4d-40b9-9de1-ee498b60c20f">
