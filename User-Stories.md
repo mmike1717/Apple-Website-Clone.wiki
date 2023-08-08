@@ -38,6 +38,7 @@ So that I can easily log out to keep my information secure.
 
 Cart Feature
 
+
 -View what is in the Cart
 I can be able to see all the products in my cart and the quantity
 
@@ -57,7 +58,11 @@ When I'm on the cart page:
 I can delete what is in my cart if i dont want the product
 
 
+
+
+
 Reviews Feature
+
 
 Create FauxTweets
 As a logged in user, I want to be able to post new Review.
