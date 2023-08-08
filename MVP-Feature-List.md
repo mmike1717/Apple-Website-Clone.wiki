@@ -25,6 +25,9 @@ Future Features
 4. Likes
 Logged in users can favorite or un favorite a product 
 
+5. Trade In
+- sell a user phone back to the company
+
 Bonus Features
 
 5. AWS Implementation
