@@ -7,11 +7,12 @@ Features List
 - Logged in users are directed to their home feed where posts made by other users are shown.
 - Logged out users are directed to a splash page asking them to login again.
 
-2. Buy Product
+2. Cart Feature
 
 - log in users can buy products/ add to their cart
 - users can see what is in their cart
 - log in users can delete products in their cart
+- log in users can update the quantity
 
 3. Review Product
 
