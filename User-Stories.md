@@ -35,17 +35,48 @@ While on any page of the site:
 I can log out of my account and be redirected to a page displaying recent FauxTweets.
 So that I can easily log out to keep my information secure.
 
-View Product
-- As a logged in or logged out user, I want to be able to view the products.
 
-- As a logged in user I can add products to my cart and view them in the cart.
-- As well as being able to remove the products.
-- And edit the quantity of the products
+Cart Feature
 
-Reviews
-- As a logged in or logged out user, I want to be able to view the reviews for the products.
+-View what is in the Cart
+I can be able to see all the products in my cart and the quantity
 
-- Only as a logged in user I can make reviews for the products I have bought. 
--Also edit a review that I have made
-- As well as edit a review I have made
+-Add to the Cart
+As a logged in user, I want to be able to add to the cart with products I want to buy.
+When I'm on the cart page:
+I can see the products and the quantity.
+
+As a logged in or logged out user, I want to be able to view the products.
+
+-Edit
+When I'm on the cart page:
+I can also edit the quantity of the products
+
+-Delete
+When I'm on the cart page:
+I can delete what is in my cart if i dont want the product
+
+
+Reviews Feature
+
+Create FauxTweets
+As a logged in user, I want to be able to post new Review.
+When I'm on a specific product page:
+I can write and submit a new review.
+
+As a logged in or logged out user, I want to be able to view all the review for the product
+
+
+When I'm on a specific product page:
+I can view the ten most recently posted reviews.
+As a logged in or logged out user, I want to be able to view all the reviews.
+
+When I'm on a specific product page and I created a review there:
+I can click "Edit" to make permanent changes to my review.
+So that I can fix any errors I make.
+
+When I'm on a specific product page and I created a review there:
+I can delete the review that I made
+
+
 
