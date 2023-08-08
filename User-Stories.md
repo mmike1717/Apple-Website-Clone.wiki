@@ -40,6 +40,7 @@ View Product
 
 - As a logged in user I can add products to my cart and view them in the cart.
 - As well as being able to remove the products.
+- And edit the quantity of the products
 
 Reviews
 - As a logged in or logged out user, I want to be able to view the reviews for the products.
