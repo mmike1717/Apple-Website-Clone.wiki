@@ -13,6 +13,8 @@ Login Page
 Home Page
 <img width="1207" alt="Screenshot 2023-08-07 at 8 11 53 PM" src="https://github.com/mmike1717/Apple-Website-Clone/assets/125857252/1d3b8caf-ffa1-4a73-b23c-e52347b31ad6">
 
+<img width="1234" alt="Screenshot 2023-08-07 at 8 14 49 PM" src="https://github.com/mmike1717/Apple-Website-Clone/assets/125857252/3899184c-8469-443d-8ea3-5950e3535eac">
+
 
 
 View the Products
