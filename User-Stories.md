@@ -26,12 +26,12 @@ Demo User
 - As an unregistered and unauthorized user, I would like an easy to find and clear button on both the /signup and /login pages to allow me to visit the site as a guest without signing up or logging in.
 
 - When I'm on either the /signup or /login pages:
-I can click on a Demo User button to log me in and allow me access as a normal user.
+- I can click on a Demo User button to log me in and allow me access as a normal user.
 So that I can test the site's features and functionality without needing to stop and enter credentials.
 
 Log Out
 - As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
-While on any page of the site:
+- While on any page of the site:
 I can log out of my account and be redirected to a page displaying recent FauxTweets.
 So that I can easily log out to keep my information secure.
 
@@ -40,21 +40,21 @@ So that I can easily log out to keep my information secure.
 Cart Feature
 
 - View what is in the Cart
-I can be able to see all the products in my cart and the quantity
+- I can be able to see all the products in my cart and the quantity
 
 - Add to the Cart
-As a logged in user, I want to be able to add to the cart with products I want to buy.
+- As a logged in user, I want to be able to add to the cart with products I want to buy.
 When I'm on the cart page:
 I can see the products and the quantity.
 
 As a logged in or logged out user, I want to be able to view the products.
 
 - Edit
-When I'm on the cart page:
+- When I'm on the cart page:
 I can also edit the quantity of the products
 
 - Delete
-When I'm on the cart page:
+- When I'm on the cart page:
 I can delete what is in my cart if I don't want the product
 
 
@@ -65,7 +65,7 @@ Reviews Feature
 
 
 - Create Review
-As a logged in user, I want to be able to post new Review.
+- As a logged in user, I want to be able to post new Review.
 When I'm on a specific product page:
 I can write and submit a new review.
 
@@ -73,17 +73,17 @@ As a logged in or logged out user, I want to be able to view all the review for 
 
 
 - View Reviews
-When I'm on a specific product page:
+- When I'm on a specific product page:
 I can view the ten most recently posted reviews.
 As a logged in or logged out user, I want to be able to view all the reviews.
 
 - Edit Review
-When I'm on a specific product page and I created a review there:
+- When I'm on a specific product page and I created a review there:
 I can click "Edit" to make permanent changes to my review.
 So that I can fix any errors I make.
 
 - Delete Review
-When I'm on a specific product page and I created a review there:
+- When I'm on a specific product page and I created a review there:
 I can delete the review that I made
 
 
