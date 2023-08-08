@@ -39,23 +39,23 @@ So that I can easily log out to keep my information secure.
 
 Cart Feature
 
--View what is in the Cart
+- View what is in the Cart
 I can be able to see all the products in my cart and the quantity
 
--Add to the Cart
+- Add to the Cart
 As a logged in user, I want to be able to add to the cart with products I want to buy.
 When I'm on the cart page:
 I can see the products and the quantity.
 
 As a logged in or logged out user, I want to be able to view the products.
 
--Edit
+- Edit
 When I'm on the cart page:
 I can also edit the quantity of the products
 
--Delete
+- Delete
 When I'm on the cart page:
-I can delete what is in my cart if i dont want the product
+I can delete what is in my cart if I don't want the product
 
 
 
@@ -64,7 +64,7 @@ I can delete what is in my cart if i dont want the product
 Reviews Feature
 
 
-Create FauxTweets
+- Create Review
 As a logged in user, I want to be able to post new Review.
 When I'm on a specific product page:
 I can write and submit a new review.
@@ -72,14 +72,17 @@ I can write and submit a new review.
 As a logged in or logged out user, I want to be able to view all the review for the product
 
 
+- View Reviews
 When I'm on a specific product page:
 I can view the ten most recently posted reviews.
 As a logged in or logged out user, I want to be able to view all the reviews.
 
+- Edit Review
 When I'm on a specific product page and I created a review there:
 I can click "Edit" to make permanent changes to my review.
 So that I can fix any errors I make.
 
+- Delete Review
 When I'm on a specific product page and I created a review there:
 I can delete the review that I made
 
